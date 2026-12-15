@@ -49,7 +49,7 @@ signals:
 private:
     void updateStatus();
 
-    double m_currentSpeed = 86.0;
+    double m_currentSpeed = 42.0;
     double m_permittedSpeed = 120.0;
     double m_targetSpeed = 80.0;
     double m_releaseSpeed = 40.0;

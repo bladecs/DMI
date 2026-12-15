@@ -3,65 +3,119 @@ import QtQuick
 Item {
     property var modelState
 
+    readonly property var distanceLabels: ["4000", "3000", "2000", "1000", "500", "0"]
+
     Rectangle {
         anchors.fill: parent
-        radius: 6
-        color: "#071a2d"
-        border.color: "#1f4668"
+        color: "#020711"
+        border.color: "#18202a"
+    }
+
+    Column {
+        id: labels
+        x: 8
+        y: parent.height * 0.075
+        width: parent.width * 0.16
+        height: parent.height * 0.86
+        Repeater {
+            model: distanceLabels
+            Item {
+                required property string modelData
+                width: labels.width
+                height: labels.height / 6
+                Text {
+                    anchors.left: parent.left
+                    anchors.verticalCenter: parent.verticalCenter
+                    text: modelData
+                    color: "#b9c0c8"
+                    font.pixelSize: Math.max(10, Math.min(parent.width * 0.27, parent.height * 0.28))
+                }
+            }
+        }
+    }
+
+    Item {
+        id: plot
+        x: parent.width * 0.19
+        y: parent.height * 0.075
+        width: parent.width * 0.78
+        height: parent.height * 0.86
+
+        Repeater {
+            model: 6
+            Rectangle {
+                required property int index
+                x: 0
+                y: index * (plot.height / 5)
+                width: plot.width
+                height: 1
+                color: "#65717d"
+            }
+        }
+
+        Rectangle {
+            x: plot.width * 0.53
+            y: 0
+            width: plot.width * 0.44
+            height: plot.height
+            color: "#14243e"
+            opacity: 0.9
+        }
+
+        Rectangle {
+            x: plot.width * 0.53
+            y: plot.height * 0.56
+            width: plot.width * 0.44
+            height: plot.height * 0.39
+            color: "#214366"
+            opacity: 0.92
+        }
+
+        Rectangle {
+            x: plot.width * 0.53
+            y: plot.height * 0.94
+            width: plot.width * 0.44
+            height: 3
+            color: "#d8df00"
+        }
+
+        Rectangle {
+            x: plot.width * 0.39
+            y: plot.height * 0.56
+            width: plot.width * 0.09
+            height: plot.height * 0.39
+            color: "#555a5e"
+        }
+
+        Column {
+            x: plot.width * 0.405
+            y: plot.height * 0.57
+            width: plot.width * 0.07
+            height: plot.height * 0.36
+            Repeater {
+                model: ["3", "4", "", "10"]
+                Item {
+                    required property string modelData
+                    width: parent.width
+                    height: parent.height / 4
+                    Text {
+                        anchors.centerIn: parent
+                        text: modelData
+                        color: "#f0f1f2"
+                        font.pixelSize: Math.max(9, parent.height * 0.45)
+                    }
+                }
+            }
+        }
     }
 
     Text {
-        x: 10
-        y: 8
-        text: "PLANNING AREA"
-        color: "#b9c9d8"
-        font.pixelSize: 11
-        font.bold: true
-    }
-
-    Row {
-        anchors.right: parent.right
-        anchors.top: parent.top
-        anchors.margins: 6
-        spacing: 4
-        Repeater {
-            model: ["0", "1000", "2000", "3000", "4000"]
-            Text {
-                required property string modelData
-                text: modelData
-                color: "#7f98aa"
-                font.pixelSize: 8
-            }
-        }
-    }
-
-    Canvas {
-        anchors.fill: parent
-        anchors.margins: 22
-        onPaint: {
-            var ctx = getContext("2d")
-            ctx.reset()
-            ctx.strokeStyle = "#35566d"
-            ctx.lineWidth = 1
-            for (var i = 0; i <= 4; i++) {
-                var x = i * width / 4
-                ctx.beginPath()
-                ctx.moveTo(x, 0)
-                ctx.lineTo(x, height)
-                ctx.stroke()
-            }
-            ctx.strokeStyle = "#dfdf00"
-            ctx.lineWidth = 4
-            ctx.beginPath()
-            ctx.moveTo(0, height * 0.28)
-            ctx.lineTo(width * 0.32, height * 0.28)
-            ctx.lineTo(width * 0.52, height * 0.62)
-            ctx.lineTo(width * 0.78, height * 0.62)
-            ctx.lineTo(width, height * 0.42)
-            ctx.stroke()
-            ctx.fillStyle = "#6ca8ca"
-            ctx.fillRect(width * 0.18, height * 0.76, 3, height * 0.16)
-        }
-        Component.onCompleted: requestPaint()
+        anchors.left: parent.left
+        anchors.bottom: parent.bottom
+        anchors.leftMargin: parent.width * 0.05
+        anchors.bottomMargin: 2
+        text: "+"
+        color: "#dce1e6"
+        font.pixelSize: 22
     }
 }

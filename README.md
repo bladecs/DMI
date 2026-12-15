@@ -6,6 +6,7 @@ DMI ERTMS/ETCS.
 ## Fitur
 
 - Tampilan Area A-G dengan layout responsif rasio 4:3
+- Layout layar bergaya DMI referensi: speedometer mph di kiri, profil jarak vertikal di tengah, dan soft key di sisi kanan
 - Circular speed gauge dan jarum kecepatan dengan status supervisi
 - Status `NoS`, `IndS`, `OvS`, `WaS`, dan `IntS`
 - Profil perencanaan lintasan dan area pesan
