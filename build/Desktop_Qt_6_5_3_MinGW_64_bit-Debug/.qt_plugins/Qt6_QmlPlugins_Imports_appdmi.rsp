@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/hafid/OneDrive/Documents/dmi
+-cmake-output
+-output-file
+C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.qt_plugins/Qt6_QmlPlugins_Imports_appdmi.cmake
+-importPath
+C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/dmi
+-importPath
+C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug
+-importPath
+C:/Qt/6.5.3/mingw_64/./qml
+-qrcFiles
+C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmake_dmi.qrc
+C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/appdmi_raw_qml_0.qrc

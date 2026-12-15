@@ -1,0 +1,5 @@
+module dmi
+typeinfo appdmi.qmltypes
+prefer :/dmi/
+Main 1.0 Main.qml
+
