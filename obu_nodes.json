@@ -1,0 +1,19 @@
+{
+  "_status": "PLACEHOLDER. Tipe data dan NodeId belum tersedia dari proyek HIMatrix F30. Isi bagian nodeId dan dataType setelah daftar node diberikan.",
+  "endpoint": "opc.tcp://TBD:4840",
+  "security": "TBD",
+  "nodes": [
+    { "name": "actualSpeed",     "access": "read",  "dataType": "TBD", "nodeId": "TBD" },
+    { "name": "permittedSpeed",  "access": "read",  "dataType": "TBD", "nodeId": "TBD" },
+    { "name": "targetSpeed",     "access": "read",  "dataType": "TBD", "nodeId": "TBD" },
+    { "name": "targetDistance",  "access": "read",  "dataType": "TBD", "nodeId": "TBD" },
+    { "name": "etcsIntervention","access": "read",  "dataType": "TBD", "nodeId": "TBD" },
+    { "name": "emergencyBrake",  "access": "write", "dataType": "TBD", "nodeId": "TBD" },
+    { "name": "throttle",        "access": "write", "dataType": "TBD", "nodeId": "TBD" },
+    { "name": "dynamicBrake",    "access": "write", "dataType": "TBD", "nodeId": "TBD" },
+    { "name": "autoBrake",       "access": "write", "dataType": "TBD", "nodeId": "TBD" },
+    { "name": "indBrake",        "access": "write", "dataType": "TBD", "nodeId": "TBD" },
+    { "name": "reverser",        "access": "write", "dataType": "TBD", "nodeId": "TBD" },
+    { "name": "pantographUp",    "access": "write", "dataType": "TBD", "nodeId": "TBD" }
+  ]
+}

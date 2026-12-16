@@ -1,6 +1,16 @@
 <RCC>
   <qresource prefix="/dmi/">
     <file alias="Main.qml">C:/Users/hafid/OneDrive/Documents/dmi/Main.qml</file>
+    <file alias="DmiScreen.qml">C:/Users/hafid/OneDrive/Documents/dmi/DmiScreen.qml</file>
+    <file alias="GridCell.qml">C:/Users/hafid/OneDrive/Documents/dmi/GridCell.qml</file>
+    <file alias="gauge.js">C:/Users/hafid/OneDrive/Documents/dmi/gauge.js</file>
+    <file alias="qml/components/AreaA_TargetDistance.qml">C:/Users/hafid/OneDrive/Documents/dmi/qml/components/AreaA_TargetDistance.qml</file>
+    <file alias="qml/components/AreaB_Speedometer.qml">C:/Users/hafid/OneDrive/Documents/dmi/qml/components/AreaB_Speedometer.qml</file>
+    <file alias="qml/components/AreaD_Planning.qml">C:/Users/hafid/OneDrive/Documents/dmi/qml/components/AreaD_Planning.qml</file>
+    <file alias="qml/components/AreaE_Messages.qml">C:/Users/hafid/OneDrive/Documents/dmi/qml/components/AreaE_Messages.qml</file>
+    <file alias="qml/components/AreaF_SoftKeys.qml">C:/Users/hafid/OneDrive/Documents/dmi/qml/components/AreaF_SoftKeys.qml</file>
+    <file alias="qml/managers/AssetRegistry.qml">C:/Users/hafid/OneDrive/Documents/dmi/qml/managers/AssetRegistry.qml</file>
+    <file alias="qml/managers/DmiStateModel.qml">C:/Users/hafid/OneDrive/Documents/dmi/qml/managers/DmiStateModel.qml</file>
   </qresource>
 </RCC>
 

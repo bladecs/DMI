@@ -1,1 +1,11 @@
 /dmi/Main.qml
+/dmi/DmiScreen.qml
+/dmi/GridCell.qml
+/dmi/gauge.js
+/dmi/qml/components/AreaA_TargetDistance.qml
+/dmi/qml/components/AreaB_Speedometer.qml
+/dmi/qml/components/AreaD_Planning.qml
+/dmi/qml/components/AreaE_Messages.qml
+/dmi/qml/components/AreaF_SoftKeys.qml
+/dmi/qml/managers/AssetRegistry.qml
+/dmi/qml/managers/DmiStateModel.qml

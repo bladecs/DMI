@@ -20,6 +20,9 @@ qt_add_qml_module(appdmi
     VERSION 1.0
     QML_FILES
         Main.qml
+        DmiScreen.qml
+        GridCell.qml
+        gauge.js
         qml/components/AreaA_TargetDistance.qml
         qml/components/AreaB_Speedometer.qml
         qml/components/AreaD_Planning.qml

@@ -6,29 +6,40 @@
                 "methods": [
                     {
                         "access": "public",
-                        "name": "togglePlayPause",
+                        "arguments": [
+                            {
+                                "name": "speed",
+                                "type": "double"
+                            }
+                        ],
+                        "name": "setCurrentSpeed",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "acknowledge",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "arguments": [
                             {
-                                "name": "play",
-                                "type": "bool"
+                                "name": "title",
+                                "type": "QString"
                             }
                         ],
-                        "name": "setPlaying",
+                        "name": "openMenu",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
-                        "name": "resetSimulation",
+                        "name": "closeMenu",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
-                        "name": "getActualCurvePointsUpToCurrent",
-                        "returnType": "QVariantList"
+                        "name": "cycleDemo",
+                        "returnType": "void"
                     }
                 ],
                 "object": true,
@@ -38,28 +49,27 @@
                         "designable": true,
                         "final": false,
                         "index": 0,
-                        "name": "positionM",
+                        "name": "currentSpeed",
                         "notify": "stateChanged",
-                        "read": "positionM",
+                        "read": "currentSpeed",
                         "required": false,
                         "scriptable": true,
                         "stored": true,
                         "type": "double",
-                        "user": false,
-                        "write": "setPositionM"
+                        "user": false
                     },
                     {
                         "constant": false,
                         "designable": true,
                         "final": false,
                         "index": 1,
-                        "name": "isPlaying",
-                        "notify": "playStateChanged",
-                        "read": "isPlaying",
+                        "name": "permittedSpeed",
+                        "notify": "stateChanged",
+                        "read": "permittedSpeed",
                         "required": false,
                         "scriptable": true,
                         "stored": true,
-                        "type": "bool",
+                        "type": "double",
                         "user": false
                     },
                     {
@@ -67,39 +77,37 @@
                         "designable": true,
                         "final": false,
                         "index": 2,
-                        "name": "simSpeedMultiplier",
+                        "name": "targetSpeed",
                         "notify": "stateChanged",
-                        "read": "simSpeedMultiplier",
+                        "read": "targetSpeed",
                         "required": false,
                         "scriptable": true,
                         "stored": true,
                         "type": "double",
-                        "user": false,
-                        "write": "setSimSpeedMultiplier"
+                        "user": false
                     },
                     {
                         "constant": false,
                         "designable": true,
                         "final": false,
                         "index": 3,
-                        "name": "drivingMode",
+                        "name": "releaseSpeed",
                         "notify": "stateChanged",
-                        "read": "drivingMode",
+                        "read": "releaseSpeed",
                         "required": false,
                         "scriptable": true,
                         "stored": true,
-                        "type": "QString",
-                        "user": false,
-                        "write": "setDrivingMode"
+                        "type": "double",
+                        "user": false
                     },
                     {
                         "constant": false,
                         "designable": true,
                         "final": false,
                         "index": 4,
-                        "name": "currentCivilSpeed",
+                        "name": "targetDistance",
                         "notify": "stateChanged",
-                        "read": "currentCivilSpeed",
+                        "read": "targetDistance",
                         "required": false,
                         "scriptable": true,
                         "stored": true,
@@ -111,13 +119,13 @@
                         "designable": true,
                         "final": false,
                         "index": 5,
-                        "name": "currentAtpSpeed",
+                        "name": "supervisionStatus",
                         "notify": "stateChanged",
-                        "read": "currentAtpSpeed",
+                        "read": "supervisionStatus",
                         "required": false,
                         "scriptable": true,
                         "stored": true,
-                        "type": "double",
+                        "type": "QString",
                         "user": false
                     },
                     {
@@ -125,13 +133,13 @@
                         "designable": true,
                         "final": false,
                         "index": 6,
-                        "name": "currentActualSpeed",
+                        "name": "activeMode",
                         "notify": "stateChanged",
-                        "read": "currentActualSpeed",
+                        "read": "activeMode",
                         "required": false,
                         "scriptable": true,
                         "stored": true,
-                        "type": "double",
+                        "type": "QString",
                         "user": false
                     },
                     {
@@ -139,13 +147,13 @@
                         "designable": true,
                         "final": false,
                         "index": 7,
-                        "name": "safetyMargin",
+                        "name": "activeLevel",
                         "notify": "stateChanged",
-                        "read": "safetyMargin",
+                        "read": "activeLevel",
                         "required": false,
                         "scriptable": true,
                         "stored": true,
-                        "type": "double",
+                        "type": "QString",
                         "user": false
                     },
                     {
@@ -153,13 +161,13 @@
                         "designable": true,
                         "final": false,
                         "index": 8,
-                        "name": "chainageText",
+                        "name": "radioStatus",
                         "notify": "stateChanged",
-                        "read": "chainageText",
+                        "read": "radioStatus",
                         "required": false,
                         "scriptable": true,
                         "stored": true,
-                        "type": "QString",
+                        "type": "bool",
                         "user": false
                     },
                     {
@@ -167,13 +175,13 @@
                         "designable": true,
                         "final": false,
                         "index": 9,
-                        "name": "currentFeature",
+                        "name": "ackRequired",
                         "notify": "stateChanged",
-                        "read": "currentFeature",
+                        "read": "ackRequired",
                         "required": false,
                         "scriptable": true,
                         "stored": true,
-                        "type": "QString",
+                        "type": "bool",
                         "user": false
                     },
                     {
@@ -181,13 +189,13 @@
                         "designable": true,
                         "final": false,
                         "index": 10,
-                        "name": "nextLimitHint",
+                        "name": "interventionActive",
                         "notify": "stateChanged",
-                        "read": "nextLimitHint",
+                        "read": "interventionActive",
                         "required": false,
                         "scriptable": true,
                         "stored": true,
-                        "type": "QString",
+                        "type": "bool",
                         "user": false
                     },
                     {
@@ -195,119 +203,13 @@
                         "designable": true,
                         "final": false,
                         "index": 11,
-                        "name": "atpModeTag",
-                        "notify": "stateChanged",
-                        "read": "atpModeTag",
+                        "name": "menuTitle",
+                        "notify": "menuChanged",
+                        "read": "menuTitle",
                         "required": false,
                         "scriptable": true,
                         "stored": true,
                         "type": "QString",
-                        "user": false
-                    },
-                    {
-                        "constant": false,
-                        "designable": true,
-                        "final": false,
-                        "index": 12,
-                        "name": "statusText",
-                        "notify": "stateChanged",
-                        "read": "statusText",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "QString",
-                        "user": false
-                    },
-                    {
-                        "constant": false,
-                        "designable": true,
-                        "final": false,
-                        "index": 13,
-                        "name": "tractionState",
-                        "notify": "stateChanged",
-                        "read": "tractionState",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "QString",
-                        "user": false
-                    },
-                    {
-                        "constant": true,
-                        "designable": true,
-                        "final": false,
-                        "index": 14,
-                        "name": "totalDistance",
-                        "read": "totalDistance",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "double",
-                        "user": false
-                    },
-                    {
-                        "constant": true,
-                        "designable": true,
-                        "final": false,
-                        "index": 15,
-                        "name": "maxYSpeed",
-                        "read": "maxYSpeed",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "double",
-                        "user": false
-                    },
-                    {
-                        "constant": true,
-                        "designable": true,
-                        "final": false,
-                        "index": 16,
-                        "name": "civilCurvePoints",
-                        "read": "civilCurvePoints",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "QVariantList",
-                        "user": false
-                    },
-                    {
-                        "constant": true,
-                        "designable": true,
-                        "final": false,
-                        "index": 17,
-                        "name": "atpCurvePoints",
-                        "read": "atpCurvePoints",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "QVariantList",
-                        "user": false
-                    },
-                    {
-                        "constant": true,
-                        "designable": true,
-                        "final": false,
-                        "index": 18,
-                        "name": "segmentsData",
-                        "read": "segmentsData",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "QVariantList",
-                        "user": false
-                    },
-                    {
-                        "constant": true,
-                        "designable": true,
-                        "final": false,
-                        "index": 19,
-                        "name": "landmarksData",
-                        "read": "landmarksData",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "QVariantList",
                         "user": false
                     }
                 ],
@@ -320,14 +222,7 @@
                     },
                     {
                         "access": "public",
-                        "name": "playStateChanged",
-                        "returnType": "void"
-                    }
-                ],
-                "slots": [
-                    {
-                        "access": "private",
-                        "name": "onSimulationTick",
+                        "name": "menuChanged",
                         "returnType": "void"
                     }
                 ],
