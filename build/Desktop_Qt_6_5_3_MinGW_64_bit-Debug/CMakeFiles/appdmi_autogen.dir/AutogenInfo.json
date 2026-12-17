@@ -1016,9 +1016,11 @@
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : 
 	[
+		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_ControlDemo_qml.cpp",
 		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_DmiScreen_qml.cpp",
 		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_GridCell_qml.cpp",
 		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_Main_qml.cpp",
+		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_PlanningView_qml.cpp",
 		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_gauge_js.cpp",
 		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaA_TargetDistance_qml.cpp",
 		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaB_Speedometer_qml.cpp",
@@ -1058,9 +1060,11 @@
 	"UIC_SEARCH_PATHS" : [],
 	"UIC_SKIP" : 
 	[
+		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_ControlDemo_qml.cpp",
 		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_DmiScreen_qml.cpp",
 		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_GridCell_qml.cpp",
 		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_Main_qml.cpp",
+		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_PlanningView_qml.cpp",
 		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_gauge_js.cpp",
 		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaA_TargetDistance_qml.cpp",
 		"C:/Users/hafid/OneDrive/Documents/dmi/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaB_Speedometer_qml.cpp",

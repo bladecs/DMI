@@ -1,6 +1,8 @@
 /dmi/Main.qml
 /dmi/DmiScreen.qml
 /dmi/GridCell.qml
+/dmi/PlanningView.qml
+/dmi/ControlDemo.qml
 /dmi/gauge.js
 /dmi/qml/components/AreaA_TargetDistance.qml
 /dmi/qml/components/AreaB_Speedometer.qml

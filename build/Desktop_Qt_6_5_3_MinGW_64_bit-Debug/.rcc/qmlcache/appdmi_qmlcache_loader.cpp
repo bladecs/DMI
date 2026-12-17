@@ -26,6 +26,20 @@ namespace _dmi_GridCell_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
+namespace _dmi_PlanningView_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::TypedFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _dmi_ControlDemo_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::TypedFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
 namespace _dmi_gauge_js { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::TypedFunction aotBuiltFunctions[];
@@ -99,6 +113,8 @@ Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/dmi/Main.qml"), &QmlCacheGeneratedCode::_dmi_Main_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/dmi/DmiScreen.qml"), &QmlCacheGeneratedCode::_dmi_DmiScreen_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/dmi/GridCell.qml"), &QmlCacheGeneratedCode::_dmi_GridCell_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/dmi/PlanningView.qml"), &QmlCacheGeneratedCode::_dmi_PlanningView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/dmi/ControlDemo.qml"), &QmlCacheGeneratedCode::_dmi_ControlDemo_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/dmi/gauge.js"), &QmlCacheGeneratedCode::_dmi_gauge_js::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/dmi/qml/components/AreaA_TargetDistance.qml"), &QmlCacheGeneratedCode::_dmi_qml_components_AreaA_TargetDistance_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/dmi/qml/components/AreaB_Speedometer.qml"), &QmlCacheGeneratedCode::_dmi_qml_components_AreaB_Speedometer_qml::unit);

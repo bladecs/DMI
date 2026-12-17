@@ -3,6 +3,8 @@
     <file alias="Main.qml">C:/Users/hafid/OneDrive/Documents/dmi/Main.qml</file>
     <file alias="DmiScreen.qml">C:/Users/hafid/OneDrive/Documents/dmi/DmiScreen.qml</file>
     <file alias="GridCell.qml">C:/Users/hafid/OneDrive/Documents/dmi/GridCell.qml</file>
+    <file alias="PlanningView.qml">C:/Users/hafid/OneDrive/Documents/dmi/PlanningView.qml</file>
+    <file alias="ControlDemo.qml">C:/Users/hafid/OneDrive/Documents/dmi/ControlDemo.qml</file>
     <file alias="gauge.js">C:/Users/hafid/OneDrive/Documents/dmi/gauge.js</file>
     <file alias="qml/components/AreaA_TargetDistance.qml">C:/Users/hafid/OneDrive/Documents/dmi/qml/components/AreaA_TargetDistance.qml</file>
     <file alias="qml/components/AreaB_Speedometer.qml">C:/Users/hafid/OneDrive/Documents/dmi/qml/components/AreaB_Speedometer.qml</file>

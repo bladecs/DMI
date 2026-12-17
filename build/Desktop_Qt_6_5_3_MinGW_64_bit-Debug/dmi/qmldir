@@ -4,6 +4,8 @@ prefer :/dmi/
 Main 1.0 Main.qml
 DmiScreen 1.0 DmiScreen.qml
 GridCell 1.0 GridCell.qml
+PlanningView 1.0 PlanningView.qml
+ControlDemo 1.0 ControlDemo.qml
 AreaA_TargetDistance 1.0 qml/components/AreaA_TargetDistance.qml
 AreaB_Speedometer 1.0 qml/components/AreaB_Speedometer.qml
 AreaD_Planning 1.0 qml/components/AreaD_Planning.qml

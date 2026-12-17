@@ -11,9 +11,16 @@ ApplicationWindow {
     minimumHeight: 480
     visible: true
     title: qsTr("ERTMS / ETCS DMI")
-    color: "#000000"
+    color: "#031122"
 
     DmiScreen {
+        id: dmiScreen
         anchors.fill: parent
+    }
+
+    ControlDemo {
+        dmiRef: dmiScreen
+        x: window.x + window.width + 10
+        y: window.y
     }
 }

@@ -27,12 +27,12 @@
 			"find_dependency",
 			"_qt_internal_find_qt_dependencies",
 			"add_dependencies",
-			"qt6_target_qml_sources",
 			"_qt_internal_scan_qml_imports",
 			"_qt_internal_generate_deploy_qml_imports_script",
 			"cmake_language",
 			"_qt_internal_finalize_executable",
 			"qt6_finalize_target",
+			"qt6_target_qml_sources",
 			"target_include_directories",
 			"_qt_internal_qml_type_registration",
 			"target_sources",
@@ -106,13 +106,13 @@
 			{
 				"command" : 4,
 				"file" : 1,
-				"line" : 60,
+				"line" : 63,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 1,
-				"line" : 42,
+				"line" : 45,
 				"parent" : 0
 			},
 			{
@@ -448,7 +448,48 @@
 				"parent" : 67
 			},
 			{
+				"file" : 1,
+				"line" : -1,
+				"parent" : 0
+			},
+			{
+				"command" : 18,
+				"file" : 25,
+				"line" : 1,
+				"parent" : 69
+			},
+			{
+				"command" : 17,
+				"file" : 0,
+				"line" : 709,
+				"parent" : 70
+			},
+			{
+				"command" : 16,
+				"file" : 0,
+				"line" : 636,
+				"parent" : 71
+			},
+			{
+				"command" : 15,
+				"file" : 0,
+				"line" : 636,
+				"parent" : 72
+			},
+			{
 				"command" : 14,
+				"file" : 5,
+				"line" : 2965,
+				"parent" : 73
+			},
+			{
+				"command" : 13,
+				"file" : 5,
+				"line" : 2817,
+				"parent" : 74
+			},
+			{
+				"command" : 19,
 				"file" : 5,
 				"line" : 610,
 				"parent" : 15
@@ -457,47 +498,6 @@
 				"command" : 13,
 				"file" : 5,
 				"line" : 2289,
-				"parent" : 69
-			},
-			{
-				"file" : 1,
-				"line" : -1,
-				"parent" : 0
-			},
-			{
-				"command" : 19,
-				"file" : 25,
-				"line" : 1,
-				"parent" : 71
-			},
-			{
-				"command" : 18,
-				"file" : 0,
-				"line" : 709,
-				"parent" : 72
-			},
-			{
-				"command" : 17,
-				"file" : 0,
-				"line" : 636,
-				"parent" : 73
-			},
-			{
-				"command" : 16,
-				"file" : 0,
-				"line" : 636,
-				"parent" : 74
-			},
-			{
-				"command" : 15,
-				"file" : 5,
-				"line" : 2965,
-				"parent" : 75
-			},
-			{
-				"command" : 13,
-				"file" : 5,
-				"line" : 2817,
 				"parent" : 76
 			},
 			{
@@ -570,13 +570,13 @@
 				"command" : 22,
 				"file" : 5,
 				"line" : 2072,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 28,
 				"file" : 5,
 				"line" : 2176,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
@@ -588,181 +588,217 @@
 				"command" : 22,
 				"file" : 5,
 				"line" : 2225,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2072,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2225,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2072,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2225,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2072,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2225,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2072,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2225,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2072,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2225,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2072,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2225,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2072,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2225,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2072,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2225,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2072,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 22,
 				"file" : 5,
 				"line" : 2225,
-				"parent" : 69
+				"parent" : 76
+			},
+			{
+				"command" : 22,
+				"file" : 5,
+				"line" : 2072,
+				"parent" : 76
+			},
+			{
+				"command" : 22,
+				"file" : 5,
+				"line" : 2225,
+				"parent" : 76
+			},
+			{
+				"command" : 22,
+				"file" : 5,
+				"line" : 2072,
+				"parent" : 76
+			},
+			{
+				"command" : 22,
+				"file" : 5,
+				"line" : 2225,
+				"parent" : 76
+			},
+			{
+				"command" : 22,
+				"file" : 5,
+				"line" : 2072,
+				"parent" : 76
+			},
+			{
+				"command" : 22,
+				"file" : 5,
+				"line" : 2225,
+				"parent" : 76
 			},
 			{
 				"command" : 27,
 				"file" : 5,
 				"line" : 2308,
-				"parent" : 69
+				"parent" : 76
 			},
 			{
 				"command" : 26,
 				"file" : 0,
 				"line" : 314,
-				"parent" : 111
+				"parent" : 117
 			},
 			{
 				"command" : 25,
 				"file" : 0,
 				"line" : 2055,
-				"parent" : 112
+				"parent" : 118
 			},
 			{
 				"command" : 22,
 				"file" : 0,
 				"line" : 1708,
-				"parent" : 113
+				"parent" : 119
 			},
 			{
 				"command" : 29,
 				"file" : 1,
-				"line" : 48,
+				"line" : 51,
 				"parent" : 0
 			},
 			{
 				"command" : 27,
 				"file" : 0,
 				"line" : 366,
-				"parent" : 115
+				"parent" : 121
 			},
 			{
 				"command" : 26,
 				"file" : 0,
 				"line" : 314,
-				"parent" : 116
+				"parent" : 122
 			},
 			{
 				"command" : 25,
 				"file" : 0,
 				"line" : 2055,
-				"parent" : 117
+				"parent" : 123
 			},
 			{
 				"command" : 22,
 				"file" : 0,
 				"line" : 1708,
-				"parent" : 118
+				"parent" : 124
 			},
 			{
 				"command" : 30,
 				"file" : 0,
 				"line" : 704,
-				"parent" : 72
+				"parent" : 70
 			},
 			{
 				"command" : 22,
 				"file" : 0,
 				"line" : 1792,
-				"parent" : 120
+				"parent" : 126
 			}
 		]
 	},
@@ -959,8 +995,11 @@
 				23,
 				25,
 				27,
-				28,
-				29
+				29,
+				31,
+				33,
+				34,
+				35
 			]
 		},
 		{
@@ -1150,12 +1189,12 @@
 	"dependencies" : 
 	[
 		{
-			"backtrace" : 70,
-			"id" : "appdmi_tooling::@6890427a1f51a3e7e1df"
+			"backtrace" : 75,
+			"id" : "appdmi_qmlimportscan::@6890427a1f51a3e7e1df"
 		},
 		{
 			"backtrace" : 77,
-			"id" : "appdmi_qmlimportscan::@6890427a1f51a3e7e1df"
+			"id" : "appdmi_tooling::@6890427a1f51a3e7e1df"
 		},
 		{
 			"id" : "appdmi_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
@@ -1318,8 +1357,11 @@
 				23,
 				25,
 				27,
-				28,
-				29
+				29,
+				31,
+				33,
+				34,
+				35
 			]
 		},
 		{
@@ -1344,12 +1386,9 @@
 				22,
 				24,
 				26,
+				28,
 				30,
-				31,
 				32,
-				33,
-				34,
-				35,
 				36,
 				37,
 				38,
@@ -1524,26 +1563,26 @@
 				207,
 				208,
 				209,
-				228,
-				229,
-				230,
-				231,
-				232,
-				233,
-				234,
-				235
-			]
-		},
-		{
-			"name" : "CMake Rules",
-			"sourceIndexes" : 
-			[
 				210,
 				211,
 				212,
 				213,
 				214,
 				215,
+				237,
+				238,
+				239,
+				240,
+				241,
+				242,
+				243,
+				244
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
 				216,
 				217,
 				218,
@@ -1555,7 +1594,16 @@
 				224,
 				225,
 				226,
-				227
+				227,
+				228,
+				229,
+				230,
+				231,
+				232,
+				233,
+				234,
+				235,
+				236
 			]
 		}
 	],
@@ -1650,994 +1698,1030 @@
 		},
 		{
 			"backtrace" : 97,
-			"path" : "qml/components/AreaA_TargetDistance.qml",
+			"path" : "PlanningView.qml",
 			"sourceGroupIndex" : 2
 		},
 		{
 			"backtrace" : 98,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaA_TargetDistance_qml.cpp",
+			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_PlanningView_qml.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 99,
-			"path" : "qml/components/AreaB_Speedometer.qml",
+			"path" : "ControlDemo.qml",
 			"sourceGroupIndex" : 2
 		},
 		{
 			"backtrace" : 100,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaB_Speedometer_qml.cpp",
+			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_ControlDemo_qml.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 101,
-			"path" : "qml/components/AreaD_Planning.qml",
+			"path" : "gauge.js",
 			"sourceGroupIndex" : 2
 		},
 		{
 			"backtrace" : 102,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaD_Planning_qml.cpp",
+			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_gauge_js.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 103,
-			"path" : "qml/components/AreaE_Messages.qml",
+			"path" : "qml/components/AreaA_TargetDistance.qml",
 			"sourceGroupIndex" : 2
 		},
 		{
 			"backtrace" : 104,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaE_Messages_qml.cpp",
+			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaA_TargetDistance_qml.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 105,
-			"path" : "qml/components/AreaF_SoftKeys.qml",
+			"path" : "qml/components/AreaB_Speedometer.qml",
 			"sourceGroupIndex" : 2
 		},
 		{
 			"backtrace" : 106,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaF_SoftKeys_qml.cpp",
+			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaB_Speedometer_qml.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 107,
-			"path" : "qml/managers/AssetRegistry.qml",
+			"path" : "qml/components/AreaD_Planning.qml",
 			"sourceGroupIndex" : 2
 		},
 		{
 			"backtrace" : 108,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/managers/AssetRegistry_qml.cpp",
+			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaD_Planning_qml.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 109,
-			"path" : "qml/managers/DmiStateModel.qml",
+			"path" : "qml/components/AreaE_Messages.qml",
 			"sourceGroupIndex" : 2
 		},
 		{
 			"backtrace" : 110,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaE_Messages_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 111,
+			"path" : "qml/components/AreaF_SoftKeys.qml",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 112,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/components/AreaF_SoftKeys_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 113,
+			"path" : "qml/managers/AssetRegistry.qml",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 114,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/managers/AssetRegistry_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 115,
+			"path" : "qml/managers/DmiStateModel.qml",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 116,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_qml/managers/DmiStateModel_qml.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 114,
+			"backtrace" : 120,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qrc_appdmi_raw_qml_0.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 119,
+			"backtrace" : 125,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qrc_dmi_assets.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/dmi/qmldir",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/sounds/S_info.wav",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/sounds/S1_toofast.wav",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/sounds/S2_warning.wav",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/sounds/click.wav",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_01.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_02.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_03.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_04.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_05.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_06.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_07.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_08.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_09.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_10.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_11.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_12.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_13.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_14.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_15.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_16.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_17.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_18.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_19.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_20.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/ATO/ATO_21.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Driver Request/DR_01.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Driver Request/DR_02.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Driver Request/DR_03.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Driver Request/DR_04.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Driver Request/DR_05.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level Crossing/LX_01.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_01.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_02.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_02a.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_03.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_04.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_06.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_07.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_08.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_08a.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_09.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_09a.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_10.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_11.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Level/LE_12.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Limited Supervision/LS_01.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_01.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_02.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_03.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_04.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_05.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_06.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_07.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_08.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_09.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_10.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_11.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_12.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_13.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_14.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_15.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_16.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_17.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_18.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_19.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_20.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_21.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_22.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_23.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Mode/MO_24.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_03.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_04.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_05.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_06.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_07.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_08.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_09.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_10.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_11.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_12.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_13.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_14.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_15.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_16.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_17.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_18.2.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_18.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_19.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_20.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_21.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_22.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Navigation/NA_23.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_01.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_02.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_03.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_04.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_05.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_06.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_07.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_08.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_09.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_10.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_11.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_12.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_13.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_14.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_15.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_16.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_17.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_18.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_19.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_20.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_21.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_22.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_23.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_24.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_25.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_26.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_27.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_28.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_29.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_30.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_31.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_32.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_33.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_34.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_35.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_36.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Planning/PL_37.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Setting/SE_01.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Setting/SE_02.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Setting/SE_03.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Setting/SE_04.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Status/ST_01.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Status/ST_02.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Status/ST_03.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Status/ST_04.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Status/ST_05.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Status/ST_06.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Supervised Manoeuvre/SM01.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Supervised Manoeuvre/SM02.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_01.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_02.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_03.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_04.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_05.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_06.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_07.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_08.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_09.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_10.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_11.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_12.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_13.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_14.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_15.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_16.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_17.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_18.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_19.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_20.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_21.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_22.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_23.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_24.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_25.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_26.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_27.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_28.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_29.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_30.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_31.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_32.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_33.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_34.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_35.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_36.bmp",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 121,
+			"backtrace" : 127,
 			"path" : "assets/symbols/Track Conditions/TC_37.bmp",
 			"sourceGroupIndex" : 2
 		},
@@ -2687,6 +2771,24 @@
 			"backtrace" : 0,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_GridCell_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_PlanningView_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_ControlDemo_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/.rcc/qmlcache/appdmi_gauge_js.cpp.rule",
 			"sourceGroupIndex" : 3
 		},
 		{
