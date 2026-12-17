@@ -6,12 +6,14 @@ Item {
     width: 640
     height: 480
 
-    // ── ETCS color palette ─────────────────────────────────────────────
-    readonly property string cWhite:  "#ffffff"
-    readonly property string cGrey:   "#c8c8c8"
-    readonly property string cDGrey:  "#555555"
-    readonly property string cRed:    "#c80000"
-    readonly property string cYellow: "#ffff00"
+    // ── ETCS color palette (ERA Table 4 – 24-bit RGB) ──────────────────
+    readonly property string cWhite:  "#ffffff"   // nr 1  255,255,255
+    readonly property string cGrey:   "#c3c3c3"   // nr 3  195,195,195
+    readonly property string cMGrey:  "#969696"   // nr 4  150,150,150
+    readonly property string cDGrey:  "#555555"   // nr 5   85, 85, 85
+    readonly property string cYellow: "#dfdf00"   // nr 8  223,223,  0
+    readonly property string cOrange: "#ea9100"   // nr 9  234,145,  0
+    readonly property string cRed:    "#bf0002"   // nr 10 191,  0,  2
     readonly property string fontFamily: "sans-serif"
     function px(n) { return n }
 
@@ -31,7 +33,8 @@ Item {
 
     property string pointerColor: supervisionStatus === "IntS"                       ? cRed
                                 : (supervisionStatus === "WaS" ||
-                                   supervisionStatus === "OvS")                      ? cYellow
+                                   supervisionStatus === "OvS")                      ? cOrange
+                                : supervisionStatus === "IndS"                       ? cYellow
                                 : cGrey
     property string digitColor: "#000000"
 
@@ -45,16 +48,24 @@ Item {
     onModeChanged:              gauge.requestPaint()
     onPointerColorChanged:      gauge.requestPaint()
 
+    // ── Z (top header bar 640×15) ──────────────────────────────────────
+    GridCell { x:0; y:0; width:640; height:15; label:"Z"; labelSize:7 }
+
+    // ── main content (y:15 offset, all coordinates below are unchanged) ─
+    Item {
+        x: 0; y: 15
+        width: 640; height: 450
+
     // ── A column ───────────────────────────────────────────────────────
     GridCell { x:0; y:0;   width:54; height:54;  label:"A1\n54×54" }
     GridCell { x:0; y:54;  width:54; height:30;  label:"A2\n54×30" }
     // A3: ruler (kiri, sqrt-spacing) + bar (kanan, fill dari bawah), bottom sejajar
     Rectangle {
         x:0; y:84; width:54; height:191
-        color: "#020c18"
+        color: "#081839"
         Rectangle {
             anchors { fill: parent; topMargin: 1; leftMargin: 1 }
-            color: "#1a4a7a"
+            color: "#294a6b"
             Rectangle {
                 anchors { fill: parent; bottomMargin: 1; rightMargin: 1 }
                 color: "#031122"
@@ -116,10 +127,10 @@ Item {
     // ── B area background (bevel border; Canvas draws speedometer on top) ──
     Rectangle {
         x:54; y:0; width:280; height:300
-        color: "#020c18"
+        color: "#081839"
         Rectangle {
             anchors { fill: parent; topMargin: 1; leftMargin: 1 }
-            color: "#1a4a7a"
+            color: "#294a6b"
             Rectangle { anchors { fill: parent; bottomMargin: 1; rightMargin: 1 } color: "#031122" }
         }
     }
@@ -165,20 +176,20 @@ Item {
         }
      // ── B area indicators (after Canvas = rendered on top) ─────────────
     // B6 = B8 target speed display
-    Rectangle { x:54;  y:264; width:36; height:36; color:"#031122"; border.color:"#1a4a7a"; border.width:1
+    Rectangle { x:54;  y:264; width:36; height:36; color:"#031122"; border.color:"#294a6b"; border.width:1
         Text { anchors.centerIn:parent; text: dmi.vt > 0 ? Math.round(dmi.vt).toString() : ""
                color: dmi.pointerColor; font.pixelSize:16; font.bold:true } }
-    Rectangle { x:140; y:264; width:36; height:36; color:"#031122"; border.color:"#1a4a7a"; border.width:1
+    Rectangle { x:140; y:264; width:36; height:36; color:"#031122"; border.color:"#294a6b"; border.width:1
         Text { anchors.centerIn:parent; text:"B3"; color:"#969696"; font.pixelSize:8 } }
-    Rectangle { x:176; y:264; width:36; height:36; color:"#031122"; border.color:"#1a4a7a"; border.width:1
+    Rectangle { x:176; y:264; width:36; height:36; color:"#031122"; border.color:"#294a6b"; border.width:1
         Text { anchors.centerIn:parent; text:"B4"; color:"#969696"; font.pixelSize:8 } }
-    Rectangle { x:212; y:264; width:36; height:36; color:"#031122"; border.color:"#1a4a7a"; border.width:1
+    Rectangle { x:212; y:264; width:36; height:36; color:"#031122"; border.color:"#294a6b"; border.width:1
         Text { anchors.centerIn:parent; text:"B5"; color:"#969696"; font.pixelSize:8 } }
 
     // B7: mode symbol — image inset 5px so grid border stays visible
     Rectangle {
         x:298; y:264; width:36; height:36
-        color:"#031122"; border.color:"#1a4a7a"; border.width:1
+        color:"#031122"; border.color:"#294a6b"; border.width:1
         Image {
             anchors { fill:parent; margins:1 }
             source: "qrc:/assets/symbols/Mode/MO_11.bmp"
@@ -188,9 +199,9 @@ Item {
     }
 
     // ── D header ───────────────────────────────────────────────────────
-    GridCell { x:334; y:0; width:40;  height:15; label:"D12"; labelSize:7; innerColor:"#071d33" }
-    GridCell { x:374; y:0; width:226; height:15; label:"D13"; labelSize:7; innerColor:"#071d33" }
-    GridCell { x:600; y:0; width:40;  height:15; label:"D14"; labelSize:7; innerColor:"#071d33" }
+    GridCell { x:334; y:0; width:40;  height:15; label:"D12"; labelSize:7; innerColor:"#081839" }
+    GridCell { x:374; y:0; width:166; height:15; label:"D13"; labelSize:7; innerColor:"#081839" }
+    GridCell { x:540; y:0; width:40;  height:15; label:"D14"; labelSize:7; innerColor:"#081839" }
 
     // ── D columns ──────────────────────────────────────────────────────
     GridCell { x:334; y:15; width:40;  height:270; label:"D1" }
@@ -199,12 +210,12 @@ Item {
     GridCell { x:424; y:15; width:25;  height:270; label:"D4"; labelRotation:-90 }
     GridCell { x:449; y:15; width:14;  height:270; label:"D5"; labelRotation:-90 }
     GridCell { x:463; y:15; width:24;  height:270; label:"D6"; labelRotation:-90 }
-    GridCell { x:487; y:15; width:153; height:270; label:"D7" }
+    GridCell { x:487; y:15; width:93;  height:270; label:"D7" }
 
     // ── D footer ───────────────────────────────────────────────────────
-    GridCell { x:334; y:285; width:40;  height:15; label:"B10"; labelSize:7; innerColor:"#071d33" }
-    GridCell { x:374; y:285; width:226; height:15; label:"D10"; labelSize:7; innerColor:"#071d33" }
-    GridCell { x:600; y:285; width:40;  height:15; label:"B11"; labelSize:7; innerColor:"#071d33" }
+    GridCell { x:334; y:285; width:40;  height:15; label:"D9";  labelSize:7; innerColor:"#081839" }
+    GridCell { x:374; y:285; width:166; height:15; label:"D10"; labelSize:7; innerColor:"#081839" }
+    GridCell { x:540; y:285; width:40;  height:15; label:"D11"; labelSize:7; innerColor:"#081839" }
 
     // ── C area ─────────────────────────────────────────────────────────
     GridCell { x:0; y:300; width:54; height:25; label:"" }
@@ -230,46 +241,72 @@ Item {
     GridCell { x:297; y:300; width:37; height:50; label:"C7";  labelSize:7 }
 
     // ── E area ─────────────────────────────────────────────────────────
-    GridCell { x:0; y:350; width:54; height:20; label:"E1"; labelSize:7 }
-    GridCell { x:0; y:370; width:54; height:20; label:"E2"; labelSize:7 }
-    GridCell { x:0; y:390; width:54; height:20; label:"E3"; labelSize:7 }
-    GridCell { x:0; y:410; width:54; height:20; label:"E4"; labelSize:7 }
+    GridCell { x:0; y:350; width:54; height:25; label:"E1"; labelSize:7 }
+    GridCell { x:0; y:375; width:54; height:25; label:"E2"; labelSize:7 }
+    GridCell { x:0; y:400; width:54; height:25; label:"E3"; labelSize:7 }
+    GridCell { x:0; y:425; width:54; height:25; label:"E4"; labelSize:7 }
 
-    GridCell { x:54; y:350; width:234; height:16; label:"E5"; labelSize:7 }
-    GridCell { x:54; y:366; width:234; height:16; label:"E6"; labelSize:7 }
-    GridCell { x:54; y:382; width:234; height:16; label:"E7"; labelSize:7 }
-    GridCell { x:54; y:398; width:234; height:16; label:"E8"; labelSize:7 }
-    GridCell { x:54; y:414; width:234; height:16; label:"E9"; labelSize:7 }
+    GridCell { x:54; y:350; width:234; height:20; label:"E5"; labelSize:7 }
+    GridCell { x:54; y:370; width:234; height:20; label:"E6"; labelSize:7 }
+    GridCell { x:54; y:390; width:234; height:20; label:"E7"; labelSize:7 }
+    GridCell { x:54; y:410; width:234; height:20; label:"E8"; labelSize:7 }
+    GridCell { x:54; y:430; width:234; height:20; label:"E9"; labelSize:7 }
 
-    GridCell { x:288; y:350; width:46; height:40; label:"E10"; labelSize:7 }
-    GridCell { x:288; y:390; width:46; height:40; label:"E11"; labelSize:7 }
+    GridCell { x:288; y:350; width:46; height:50; label:"E10"; labelSize:7 }
+    Image {
+        x:289; y:351; width:44; height:48
+        source: "qrc:/assets/symbols/Navigation/NA_13.bmp"
+        fillMode: Image.PreserveAspectFit
+        smooth: false
+    }
+    GridCell { x:288; y:400; width:46; height:50; label:"E11"; labelSize:7 }
+    Image {
+        x:289; y:401; width:44; height:48
+        source: "qrc:/assets/symbols/Navigation/NA_14.bmp"
+        fillMode: Image.PreserveAspectFit
+        smooth: false
+    }
 
     // ── G area ─────────────────────────────────────────────────────────
-    GridCell { x:334; y:300; width:61; height:50; label:"G1";  labelSize:7 }
-    GridCell { x:395; y:300; width:61; height:50; label:"G2";  labelSize:7 }
-    GridCell { x:456; y:300; width:61; height:50; label:"G3";  labelSize:7 }
-    GridCell { x:517; y:300; width:61; height:50; label:"G4";  labelSize:7 }
-    GridCell { x:578; y:300; width:62; height:50; label:"G5";  labelSize:7 }
+    GridCell { x:334; y:300; width:49; height:50; label:"G1";  labelSize:7 }
+    GridCell { x:383; y:300; width:49; height:50; label:"G2";  labelSize:7 }
+    GridCell { x:432; y:300; width:49; height:50; label:"G3";  labelSize:7 }
+    GridCell { x:481; y:300; width:49; height:50; label:"G4";  labelSize:7 }
+    GridCell { x:530; y:300; width:50; height:50; label:"G5";  labelSize:7 }
 
-    GridCell { x:334; y:350; width:61; height:50; label:"G6";  labelSize:7 }
-    GridCell { x:395; y:350; width:61; height:50; label:"G7";  labelSize:7 }
-    GridCell { x:456; y:350; width:61; height:50; label:"G8";  labelSize:7 }
-    GridCell { x:517; y:350; width:61; height:50; label:"G9";  labelSize:7 }
-    GridCell { x:578; y:350; width:62; height:50; label:"G10"; labelSize:7 }
+    GridCell { x:334; y:350; width:49; height:50; label:"G6";  labelSize:7 }
+    GridCell { x:383; y:350; width:49; height:50; label:"G7";  labelSize:7 }
+    GridCell { x:432; y:350; width:49; height:50; label:"G8";  labelSize:7 }
+    GridCell { x:481; y:350; width:49; height:50; label:"G9";  labelSize:7 }
+    GridCell { x:530; y:350; width:50; height:50; label:"G10"; labelSize:7 }
 
-    GridCell { x:334; y:400; width:78;  height:30; label:"G11"; labelSize:7 }
-    GridCell { x:412; y:400; width:150; height:30; label:"G12"; labelSize:7 }
-    GridCell { x:562; y:400; width:78;  height:30; label:"G13"; labelSize:7 }
+    GridCell { x:334; y:400; width:63;  height:50; label:"G11"; labelSize:7 }
+    GridCell { x:397; y:400; width:120; height:50; label:"G12"; labelSize:7 }
+    Image {
+        x:439; y:406; width:36; height:36
+        source: "qrc:/assets/symbols/Driver Request/DR_03.bmp"
+        fillMode: Image.PreserveAspectFit
+        smooth: false
+    }
+    GridCell { x:517; y:400; width:63;  height:50; label:"G13"; labelSize:7 }
 
-    // ── F row ──────────────────────────────────────────────────────────
-    GridCell { x:0;   y:430; width:64; height:50; label:"F1" }
-    GridCell { x:64;  y:430; width:64; height:50; label:"F2" }
-    GridCell { x:128; y:430; width:64; height:50; label:"F3" }
-    GridCell { x:192; y:430; width:64; height:50; label:"F4" }
-    GridCell { x:256; y:430; width:64; height:50; label:"F5" }
-    GridCell { x:320; y:430; width:64; height:50; label:"F6" }
-    GridCell { x:384; y:430; width:64; height:50; label:"F7" }
-    GridCell { x:448; y:430; width:64; height:50; label:"F8" }
-    GridCell { x:512; y:430; width:64; height:50; label:"F9" }
-    GridCell { x:576; y:430; width:64; height:50; label:"F10" }
+    // ── F column (right strip, 60×50 per key) ─────────────────────────
+    Rectangle { x:580; y:0; width:60; height:50; color:"#031122"; border.color:"#294a6b"; border.width:1
+        Text { anchors.centerIn:parent; text:"Main"; color:"#969696"; font.pixelSize:15; font.bold:true } }
+    Rectangle { x:580; y:50; width:60; height:50; color:"#031122"; border.color:"#294a6b"; border.width:1
+        Text { anchors.centerIn:parent; text:"Over-\nride"; color:"#969696"; font.pixelSize:15; font.bold:true } }
+    Rectangle { x:580; y:100; width:60; height:50; color:"#031122"; border.color:"#294a6b"; border.width:1
+        Text { anchors.centerIn:parent; text:"Data\nview"; color:"#969696"; font.pixelSize:15; font.bold:true } }
+    Rectangle { x:580; y:150; width:60; height:50; color:"#031122"; border.color:"#294a6b"; border.width:1
+        Text { anchors.centerIn:parent; text:"Spec"; color:"#969696"; font.pixelSize:15; font.bold:true } }
+    GridCell { x:580; y:200; width:60; height:50; label:"F5";  labelSize:7 }
+    GridCell { x:580; y:250; width:60; height:50; label:"F6";  labelSize:7 }
+    GridCell { x:580; y:300; width:60; height:50; label:"F7";  labelSize:7 }
+    GridCell { x:580; y:350; width:60; height:50; label:"F8";  labelSize:7 }
+    GridCell { x:580; y:400; width:60; height:50; label:"F9";  labelSize:7 }
+
+    } // end main content Item
+
+    // ── Y (bottom footer bar 640×15) ──────────────────────────────────
+    GridCell { x:0; y:465; width:640; height:15; label:"Y"; labelSize:7 }
 }

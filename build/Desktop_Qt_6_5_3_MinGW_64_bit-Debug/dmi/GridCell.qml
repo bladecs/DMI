@@ -8,11 +8,11 @@ Rectangle {
     property real   labelRotation: 0
     property color  innerColor: "#031122"
 
-    color: "#020c18"                        // tepi atas + kiri (gelap/shadow)
+    color: "#081839"                        // tepi atas + kiri – ERA shadow nr 7
 
     Rectangle {
         anchors { fill: parent; topMargin: 1; leftMargin: 1 }
-        color: "#1a4a7a"                    // tepi bawah + kanan (terang/highlight)
+        color: "#294a6b"                    // tepi bawah + kanan – ERA PASP light nr 12
 
         Rectangle {
             anchors { fill: parent; bottomMargin: 1; rightMargin: 1 }
